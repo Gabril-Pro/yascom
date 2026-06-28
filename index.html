@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ياسر كوم | خدمات ستارلينك وفيزا وماستر كارد</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="#" class="logo">
+                <div class="logo-icon"><i class="fas fa-satellite"></i></div>
+                <span class="logo-text">ياسر <span>كوم</span></span>
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="قائمة">
+      <i class="fas fa-bars" id="hamburgerIcon"></i>
+    </button>
+            <ul class="nav-links" id="navMenu">
+                <li><a href="#">الرئيسية</a></li>
+                <li><a href="#services">الخدمات</a></li>
+                <li><a href="#payments">مواقع الدفع</a></li>
+                <li><a href="#calc">حاسبة العملات</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+                <li><a href="#contact" class="nav-cta">ابدأ الآن</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="orb orb1"></div>
+            <div class="orb orb2"></div>
+            <div class="orb orb3"></div>
+            <!-- grid lines -->
+            <svg style="position:absolute;inset:0;width:100%;height:100%;opacity:0.04" xmlns="http://www.w3.org/2000/svg">
+      <defs><pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+        <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#fff" stroke-width="0.5"/>
+      </pattern></defs>
+      <rect width="100%" height="100%" fill="url(#grid)"/>
+    </svg>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge"><i class="fas fa-circle" style="font-size:0.5rem;color:#22C55E"></i> خدمات رقمية ومالية متكاملة في السودان</div>
+            <h1> <span class="grad">ياسر كوم</span><br>للخدمات الرقمية والتقنية </h1>
+            <p>اشتراكات ستارلينك، فيزا وماستر كارد، تبديل العملات، استرجاع الحسابات، الدفع للمواقع العالمية، ودعم فني 24/7</p>
+            <div class="hero-btns">
+                <a href="#services" class="btn btn-primary"><i class="fas fa-rocket"></i> استكشف الخدمات</a>
+                <a href="#contact" class="btn btn-ghost"><i class="fab fa-whatsapp"></i> تواصل معنا</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><span class="stat-num" id="sUsers">0</span><span class="stat-lbl">عميل نشط</span></div>
+                <div class="stat"><span class="stat-num" id="sSat">0</span><span class="stat-lbl">% رضا العملاء</span></div>
+                <div class="stat"><span class="stat-num">24</span><span class="stat-lbl">/ 7 دعم فني</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section section-alt" id="services">
+        <div class="inner">
+            <div class="section-head">
+                <span class="section-tag">خدماتنا</span>
+                <h2>ماذا نقدم لك؟</h2>
+                <div class="divider"></div>
+                <p>حلول متكاملة تغطي احتياجاتك الرقمية والمالية بكل سهولة وأمان</p>
+            </div>
+            <div class="services-grid">
+
+                <!-- ستارلينك -->
+                <div class="svc-card" data-svc="اشتراكات ستارلينك">
+                    <div class="svc-icon-wrap ic-blue"><i class="fas fa-satellite-dish"></i></div>
+                    <h3>اشتراكات ستارلينك</h3>
+                    <p>تفعيل وتجديد اشتراكات ستارلينك للأفراد والشركات بسرعة وأمان مع ضمان الاتصال الدائم.</p>
+                    <div class="svc-tags">
+                        <span class="tag">تفعيل فوري</span>
+                        <span class="tag">تجديد الاشتراك</span>
+                        <span class="tag">دعم كامل</span>
+                    </div>
+                    <button class="svc-link">طلب الخدمة <i class="fas fa-arrow-left"></i></button>
+                </div>
+
+                <!-- فيزا وماستر كارد -->
+                <div class="svc-card" data-svc="فيزا وماستر كارد">
+                    <div class="svc-icon-wrap ic-cyan"><i class="fas fa-credit-card"></i></div>
+                    <h3>فيزا وماستر كارد</h3>
+                    <p>إصدار وشحن بطاقات فيزا وماستر كارد للدفع الدولي، مع خدمة تبديل العملات بأفضل الأسعار.</p>
+                    <div class="svc-tags">
+                        <span class="tag">فيزا</span>
+                        <span class="tag">ماستر كارد</span>
+                        <span class="tag">تبديل عملات</span>
+                    </div>
+                    <button class="svc-link">طلب الخدمة <i class="fas fa-arrow-left"></i></button>
+                </div>
+
+                <!-- استرجاع الحسابات -->
+                <div class="svc-card" data-svc="استرجاع الحسابات الضائعة">
+                    <div class="svc-icon-wrap ic-purple"><i class="fas fa-user-shield"></i></div>
+                    <h3>استرجاع الحسابات</h3>
+                    <p>استعادة حساباتك الضائعة في منصات التواصل الاجتماعي والبريد الإلكتروني والتطبيقات المختلفة.</p>
+                    <div class="svc-tags">
+                        <span class="tag">سوشيال ميديا</span>
+                        <span class="tag">بريد إلكتروني</span>
+                        <span class="tag">تطبيقات</span>
+                    </div>
+                    <button class="svc-link">طلب الخدمة <i class="fas fa-arrow-left"></i></button>
+                </div>
+
+                <!-- الدفع العالمي -->
+                <div class="svc-card" data-svc="الدفع للمواقع العالمية">
+                    <div class="svc-icon-wrap ic-green"><i class="fas fa-globe-americas"></i></div>
+                    <h3>الدفع للمواقع العالمية</h3>
+                    <p>دفع آمن وسريع لكبرى المنصات العالمية: أمازون، شي ان، ChatGPT، علي بابا، كانفا، كورسيرا وغيرها.</p>
+                    <div class="svc-tags">
+                        <span class="tag">أمازون</span>
+                        <span class="tag">ChatGPT</span>
+                        <span class="tag">كورسيرا</span>
+                        <span class="tag">كانفا</span>
+                    </div>
+                    <button class="svc-link">طلب الخدمة <i class="fas fa-arrow-left"></i></button>
+                </div>
+
+                <!-- الدعم الفني -->
+                <div class="svc-card" data-svc="الدعم الفني على مدار الساعة">
+                    <div class="svc-icon-wrap ic-orange"><i class="fas fa-headset"></i></div>
+                    <h3>الدعم الفني 24/7</h3>
+                    <p>فريق متخصص جاهز لمساعدتك في أي وقت وحل جميع مشكلاتك التقنية على مدار الساعة طوال الأسبوع.</p>
+                    <div class="svc-tags">
+                        <span class="tag">24 ساعة</span>
+                        <span class="tag">7 أيام</span>
+                        <span class="tag">استجابة فورية</span>
+                    </div>
+                    <button class="svc-link">تواصل الآن <i class="fas fa-arrow-left"></i></button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PAYMENTS SECTION -->
+    <section class="section" id="payments">
+        <div class="inner">
+            <div class="section-head">
+                <span class="section-tag">الدفع العالمي</span>
+                <h2>نوصلك لكل المنصات العالمية</h2>
+                <div class="divider"></div>
+                <p>ندفع نيابةً عنك لأكبر المواقع العالمية بسرعة وأمان</p>
+            </div>
+            <div class="pay-grid">
+                <div class="pay-item" onclick="openModal('الدفع لأمازون')">
+                    <div class="pay-logo">🛒</div>
+                    <span>أمازون</span>
+                </div>
+                <div class="pay-item" onclick="openModal('الدفع لشي ان')">
+                    <div class="pay-logo">👗</div>
+                    <span>شي ان</span>
+                </div>
+                <div class="pay-item" onclick="openModal('الاشتراك في ChatGPT')">
+                    <div class="pay-logo">🤖</div>
+                    <span>ChatGPT</span>
+                </div>
+                <div class="pay-item" onclick="openModal('الدفع لعلي بابا')">
+                    <div class="pay-logo">🏪</div>
+                    <span>علي بابا</span>
+                </div>
+                <div class="pay-item" onclick="openModal('الاشتراك في كانفا')">
+                    <div class="pay-logo">🎨</div>
+                    <span>كانفا</span>
+                </div>
+                <div class="pay-item" onclick="openModal('الاشتراك في كورسيرا')">
+                    <div class="pay-logo">📚</div>
+                    <span>كورسيرا</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CURRENCY CALC -->
+    <section class="section section-alt" id="calc">
+        <div class="inner">
+            <div class="section-head">
+                <span class="section-tag">تبديل العملات</span>
+                <h2>حاسبة تبديل العملات</h2>
+                <div class="divider"></div>
+                <p>احسب قيمة العملات مقابل الجنيه السوداني</p>
+            </div>
+            <div class="calc-wrap">
+                <div class="calc-card">
+                    <div class="calc-display">
+                        <div class="calc-result" id="calcResult">0.00 ج.س</div>
+                        <div class="calc-eq" id="calcEq">أدخل المبلغ لمعرفة القيمة</div>
+                    </div>
+                    <div class="calc-controls">
+                        <div class="input-g" style="flex:1.2">
+                            <label>المبلغ</label>
+                            <input type="number" id="calcAmt" value="1" min="0" step="any">
+                        </div>
+                        <div class="input-g" style="flex:1.5">
+                            <label>العملة</label>
+                            <select id="calcCur">
+              <option value="USD">🇺🇸 دولار أمريكي</option>
+              <option value="SAR">🇸🇦 ريال سعودي</option>
+              <option value="AED">🇦🇪 درهم إماراتي</option>
+              <option value="KWD">🇰🇼 دينار كويتي</option>
+              <option value="BHD">🇧🇭 دينار بحريني</option>
+              <option value="OMR">🇴🇲 ريال عماني</option>
+              <option value="QAR">🇶🇦 ريال قطري</option>
+              <option value="EUR">🇪🇺 يورو</option>
+              <option value="GBP">🇬🇧 جنيه إسترليني</option>
+              <option value="TRY">🇹🇷 ليرة تركية</option>
+              <option value="EGP">🇪🇬 جنيه مصري</option>
+              <option value="CNY">🇨🇳 يوان صيني</option>
+              <option value="INR">🇮🇳 روبية هندية</option>
+            </select>
+                        </div>
+                        <button class="btn-convert" id="calcBtn"><i class="fas fa-sync-alt"></i> تحويل</button>
+                    </div>
+                    <p class="rate-note">* أسعار تقريبية للإرشاد — سعر الدولار ≈ 5,200 ج.س | الأسعار قابلة للتغيير</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="section" id="why">
+        <div class="inner">
+            <div class="section-head">
+                <span class="section-tag">لماذا ياسر كوم</span>
+                <h2>ثق بنا لأننا نستحق ثقتك</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="why-grid">
+                <div class="why-item">
+                    <div class="why-icon">🔒</div>
+                    <h4>أمان تام</h4>
+                    <p>حماية كاملة لبياناتك ومعاملاتك المالية بأعلى معايير الأمان</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon">⚡</div>
+                    <h4>سرعة الإنجاز</h4>
+                    <p>خدمات فورية بدون انتظار، نُنجز طلبك بأسرع وقت ممكن</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon">🕐</div>
+                    <h4>دعم 24 / 7</h4>
+                    <p>فريقنا متاح على مدار الساعة طوال أيام الأسبوع لخدمتك</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon">💎</div>
+                    <h4>جودة مضمونة</h4>
+                    <p>نضمن جودة خدماتنا أو نُعيد لك أموالك كاملةً دون قيد</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon">🌍</div>
+                    <h4>وصول عالمي</h4>
+                    <p>نوصلك لأي موقع أو خدمة عالمية بكل سهولة من السودان</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="inner">
+            <h2>جاهز للبدء اليوم؟</h2>
+            <p>تواصل معنا الآن واحصل على خدمة ياسر كوم بكل سرعة وسهولة</p>
+            <div class="cta-btns">
+                <a href="https://wa.me/249991140405" target="_blank" class="btn btn-primary"><i class="fab fa-whatsapp"></i> واتساب</a>
+                <a href="mailto:yasercom@outlook.sa" class="btn btn-ghost"><i class="fas fa-envelope"></i> راسلنا</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-alt" id="contact">
+        <div class="inner">
+            <div class="section-head">
+                <span class="section-tag">تواصل معنا</span>
+                <h2>نحن هنا دائماً</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="contact-grid">
+                <a href="https://wa.me/249991140405" target="_blank" class="contact-card">
+                    <div class="cc-icon cc-wa"><i class="fab fa-whatsapp"></i></div>
+                    <div class="cc-info">
+                        <h4>واتساب 1</h4>
+                        <p>+249 991 140 405</p>
+                        <p style="color:var(--accent);font-size:0.8rem;">🟢 متاح الآن</p>
+                    </div>
+                </a>
+                <a href="https://wa.me/249911178728" target="_blank" class="contact-card">
+                    <div class="cc-icon cc-wa2"><i class="fab fa-whatsapp"></i></div>
+                    <div class="cc-info">
+                        <h4>واتساب 2</h4>
+                        <p>+249 911 178 728</p>
+                        <p style="color:var(--accent);font-size:0.8rem;">🟢 متاح الآن</p>
+                    </div>
+                </a>
+                <a href="mailto:yasercom@outlook.sa" class="contact-card">
+                    <div class="cc-icon cc-mail"><i class="fas fa-envelope"></i></div>
+                    <div class="cc-info">
+                        <h4>البريد الإلكتروني</h4>
+                        <p>yasercom@outlook.sa</p>
+                        <p style="color:var(--muted);font-size:0.8rem;">رد خلال ساعات</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="foot-brand">
+                <div class="logo" style="text-decoration:none;">
+                    <div class="logo-icon" style="width:36px;height:36px;font-size:0.95rem;"><i class="fas fa-satellite"></i></div>
+                    <span class="logo-text">ياسر <span>كوم</span></span>
+                </div>
+                <p>خدمات تقنية ومالية متكاملة تخدم عملاءنا في السودان وخارجه.</p>
+            </div>
+            <div class="foot-col">
+                <h5>روابط سريعة</h5>
+                <ul>
+                    <li><a href="#">الرئيسية</a></li>
+                    <li><a href="#services">الخدمات</a></li>
+                    <li><a href="#calc">حاسبة العملات</a></li>
+                    <li><a href="#payments">مواقع الدفع</a></li>
+                </ul>
+            </div>
+            <div class="foot-col">
+                <h5>خدماتنا</h5>
+                <ul>
+                    <li><a href="#" onclick="openModal('اشتراكات ستارلينك');return false;">ستارلينك</a></li>
+                    <li><a href="#" onclick="openModal('فيزا وماستر كارد');return false;">فيزا وماستر كارد</a></li>
+                    <li><a href="#" onclick="openModal('استرجاع الحسابات الضائعة');return false;">استرجاع الحسابات</a></li>
+                    <li><a href="#" onclick="openModal('الدعم الفني على مدار الساعة');return false;">الدعم الفني</a></li>
+                </ul>
+            </div>
+            <div class="foot-col">
+                <h5>اتصل بنا</h5>
+                <p><i class="fas fa-envelope" style="color:var(--accent)"></i> yasercom@outlook.sa</p>
+                <p><i class="fab fa-whatsapp" style="color:#25D366"></i> +249 991 140 405</p>
+                <p><i class="fab fa-whatsapp" style="color:#25D366"></i> +249 911 178 728</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 ياسر كوم – جميع الحقوق محفوظة &nbsp;|&nbsp; نحن لا نتبع لشركة ستارلينك</p>
+        </div>
+    </footer>
+
+    <!-- MODAL -->
+    <div class="modal-bg" id="modal">
+        <div class="modal-box">
+            <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+            <div class="modal-icon" id="mIcon">📡</div>
+            <h3>تواصل معنا</h3>
+            <p class="modal-svc" id="mSvc"></p>
+            <div class="modal-btns">
+                <a href="https://wa.me/249991140405" target="_blank" class="m-btn m-btn-wa">
+                    <i class="fab fa-whatsapp"></i> واتساب — 0991 140 405
+                </a>
+                <a href="https://wa.me/249911178728" target="_blank" class="m-btn m-btn-wa">
+                    <i class="fab fa-whatsapp"></i> واتساب — 0911 178 728
+                </a>
+                <a href="mailto:yasercom@outlook.sa" class="m-btn m-btn-mail">
+                    <i class="fas fa-envelope"></i> راسلنا عبر الإيميل
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- BTT -->
+    <button id="btt" aria-label="العودة للأعلى">↑</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
